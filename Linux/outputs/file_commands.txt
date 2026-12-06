@@ -1,0 +1,6 @@
+## echo & redirection demo
+hello linux
+## grep demo
+hello linux
+## wc
+ 1  2 12 /tmp/demo.txt

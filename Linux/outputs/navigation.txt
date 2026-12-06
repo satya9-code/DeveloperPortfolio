@@ -1,0 +1,13 @@
+## pwd
+/c/Users/dell/Downloads/DeveloperPortfolio (7)/Developerportfolio
+
+## ls -la
+total 16
+drwxr-xr-x 1 dell 197609    0 Dec  6 10:56 .
+drwxr-xr-x 1 dell 197609    0 Dec  6 10:56 ..
+drwxr-xr-x 1 dell 197609    0 Dec  6 10:56 API
+drwxr-xr-x 1 dell 197609    0 Dec  6 11:01 Linux
+drwxr-xr-x 1 dell 197609    0 Dec  6 10:56 Portfolio
+-rw-r--r-- 1 dell 197609 2129 Dec  6 10:56 README.md
+drwxr-xr-x 1 dell 197609    0 Dec  6 10:56 Screenshots
+drwxr-xr-x 1 dell 197609    0 Dec  6 10:56 ShellScripts

@@ -1,0 +1,13 @@
+=== SYSTEM PROFILE ===
+Generated on: Sun Dec  6 11:01:20 IST 2026
+User        : dell
+Hostname    : satyaa
+Kernel/OS   : MINGW64_NT-10.0-26300 satyaa 3.6.10-710e5275.x86_64 2026-07-28 09:32 UTC x86_64 Msys
+Uptime      : 
+
+--- OS release ---
+--- CPU ---
+--- Memory ---
+--- Disk ---
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  476G   86G  391G  19% /

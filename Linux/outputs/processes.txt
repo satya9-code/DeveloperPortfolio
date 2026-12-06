@@ -1,0 +1,9 @@
+## ps aux (top 15)
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+      198     180     180      17548  pty0      197609 11:01:21 /usr/bin/ps
+      143     142     143       3592  pty0      197609 10:57:04 /usr/bin/bash
+      199     180     180      18768  pty0      197609 11:01:21 /usr/bin/head
+      180     143     180      21512  pty0      197609 11:01:20 /usr/bin/bash
+      142       1     142      20000  ?         197609 10:57:04 /usr/bin/mintty
+
+## top (1 snapshot)
